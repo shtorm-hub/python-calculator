@@ -5,6 +5,8 @@ def calculate(num1, num2, operation):
         return num1 - num2
     elif operation == "*":
         return num1 * num2
+    elif operation == "**":
+        return num1 ** num2
     elif operation == "/":
         if num2 == 0:
             return "0-ге бөлуге болмайды!"
@@ -45,11 +47,12 @@ while True:
     except ValueError:
         print("Қате сан енгізілді, қайта жазып көр :)")
         continue
-    print("Бұл сандармен не істегің келеді? Керек операцияның санын жаз:")
+    print("Бұл сандармен не істегің келеді? Керек операцияны жаз:")
     print("+. Қосу")
     print("-. Азайту")
     print("*. Көбейту")
     print("/. Бөлу")
+    print("**. дәрежесі")
     try:
         operation = input("Операцияны таңда:")
         result = calculate(num1, num2, operation)
