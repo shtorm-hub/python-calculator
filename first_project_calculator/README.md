@@ -13,5 +13,5 @@ My first mini calculator project written in Python.
 ## How to run
 
 ```bash
-python project_calculate.py
+python calculator.py
 ```
